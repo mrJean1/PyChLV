@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="ascii"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+          "DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <title>pychlv.chlvs.ChLVr</title>
+  <link rel="stylesheet" href="epydoc.css" type="text/css" />
+  <script type="text/javascript" src="epydoc.js"></script>
+</head>
+
+<body bgcolor="white" text="black" link="blue" vlink="#204080"
+      alink="#204080">
+<!-- ==================== NAVIGATION BAR ==================== -->
+<table class="navbar" border="0" width="100%" cellpadding="0"
+       bgcolor="#a0c0ff" cellspacing="0">
+  <tr valign="middle">
+  <!-- Home link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="pychlv-module.html">Home</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Tree link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="module-tree.html">Trees</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Index link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="identifier-index.html">Indices</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Help link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="help.html">Help</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Project homepage -->
+      <th class="navbar" align="right" width="100%">
+        <table border="0" cellpadding="0" cellspacing="0">
+          <tr><th class="navbar" align="center"
+            ><a class="navbar" target="_top" href="https://GitHub.com/mrJean1/PyChLV">pychlv</a></th>
+          </tr></table></th>
+  </tr>
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="100%">
+      <span class="breadcrumbs">
+        <a href="pychlv-module.html">Package&nbsp;pychlv</a> ::
+        <a href="pychlv.chlvs-module.html" onclick="show_private();">Module&nbsp;chlvs</a> ::
+        Class&nbsp;ChLVr
+      </span>
+    </td>
+    <td>
+      <table cellpadding="0" cellspacing="0">
+        <!-- hide/show private -->
+        <tr><td align="right"><span class="options"
+            >[<a href="frames.html" target="_top">frames</a
+            >]&nbsp;|&nbsp;<a href="pychlv.chlvs.ChLVr-class.html"
+            target="_top">no&nbsp;frames</a>]</span></td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<!-- ==================== CLASS DESCRIPTION ==================== -->
+<h1 class="epydoc">Class ChLVr</h1><p class="nomargin-top"></p>
+<pre class="base-tree">
+                        object --+        
+                                 |        
+                             _ChLV --+    
+                                     |    
+            object --+               |    
+                     |               |    
+pygeodesy.named._Named --+           |    
+                         |           |    
+pygeodesy.named._NamedBase --+       |    
+                             |       |    
+  <a href="pygeodesy.ltp.LocalCartesian-class.html">pygeodesy.ltp.LocalCartesian</a> --+   |    
+                                 |   |    
+                 <a href="pygeodesy.ltp.Ltp-class.html">pygeodesy.ltp.Ltp</a> --+    
+                                     |    
+                                  <a href="pychlv.chlvs.ChLV-class.html">ChLV</a> --+
+                                         |
+                    object --+           |
+                             |           |
+        pygeodesy.named._Named --+       |
+                                 |       |
+        pygeodesy.named._NamedBase --+   |
+                                     |   |
+          <a href="pygeodesy.ltp.LocalCartesian-class.html">pygeodesy.ltp.LocalCartesian</a> --+
+                                         |
+                                        <strong class="uidshort">ChLVr</strong>
+</pre>
+
+<hr />
+<p>Conversion between (Bessel1841) geodetic and <i>Swiss</i> projection 
+  coordinates using the <a 
+  href="https://www.SwissTopo.admin.CH/dam/en/sd-web/c46Fz-MHIc3u/refsys-EN.pdf"
+  target="_top">SwissTopo Rigorous</a> formulas 3.2 and 3.3, December 2018,
+  pp 20-21.</p>
+
+<!-- ==================== INSTANCE METHODS ==================== -->
+<a name="section-InstanceMethods"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Instance Methods</span></td>
+</tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pychlv.chlvs.ChLVr-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">name</span>=<span class="summary-sig-default"><code class="variable-quote">'</code><code class="variable-string">Bern</code><code class="variable-quote">'</code></span>)</span><br />
+      New <a href="pychlv.chlvs.ChLVr-class.html" class="link">ChLVr</a> 
+      <i>Rigorous SwissTopo</i> converter, centered at <i>Bern, Ch</i>.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pychlv.chlvs.ChLVr-class.html#forward" class="summary-sig-name">forward</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">latlonh</span>,
+        <span class="summary-sig-arg">lon</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">height</span>=<span class="summary-sig-default">0</span>,
+        <span class="summary-sig-arg">M</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">**name</span>)</span><br />
+      Convert (Bessel1841) geodetic to <i>Swiss</i> (Mercator) projection 
+      coordinates.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pychlv.chlvs.ChLVr-class.html#reverse" class="summary-sig-name">reverse</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">enh_</span>,
+        <span class="summary-sig-arg">n</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">h_</span>=<span class="summary-sig-default">0</span>,
+        <span class="summary-sig-arg">M</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">**name</span>)</span><br />
+      Convert <i>Swiss</i> (Mercator) projection to (Bessel1841) geodetic 
+      coordinates.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="summary">
+    <p class="indent-wrapped-lines"><b>Inherited from <code><a href="pygeodesy.ltp.LocalCartesian-class.html">pygeodesy.ltp.LocalCartesian</a></code></b>:
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#__eq__">__eq__</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#reset">reset</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#toStr">toStr</a></code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code>pygeodesy.named._NamedBase</code></b>:
+      <code>__repr__</code>,
+      <code>__str__</code>,
+      <code>others</code>,
+      <code>toRepr</code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code>pygeodesy.named._Named</code></b>:
+      <code>__format__</code>,
+      <code>__imatmul__</code>,
+      <code>__matmul__</code>,
+      <code>__rmatmul__</code>,
+      <code>attrs</code>,
+      <code>classof</code>,
+      <code>copy</code>,
+      <code>dup</code>,
+      <code>methodname</code>,
+      <code>rename</code>,
+      <code>renamed</code>,
+      <code>toStr2</code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
+      <code>__delattr__</code>,
+      <code>__getattribute__</code>,
+      <code>__hash__</code>,
+      <code>__new__</code>,
+      <code>__reduce__</code>,
+      <code>__reduce_ex__</code>,
+      <code>__setattr__</code>,
+      <code>__sizeof__</code>,
+      <code>__subclasshook__</code>
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- ==================== STATIC METHODS ==================== -->
+<a name="section-StaticMethods"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Static Methods</span></td>
+</tr>
+  <tr>
+    <td colspan="2" class="summary">
+    <p class="indent-wrapped-lines"><b>Inherited from <code><a href="pychlv.chlvs.ChLV-class.html">ChLV</a></code></b>:
+      <code><a href="pychlv.chlvs.ChLV-class.html#false2">false2</a></code>,
+      <code><a href="pychlv.chlvs.ChLV-class.html#isLV03">isLV03</a></code>,
+      <code><a href="pychlv.chlvs.ChLV-class.html#isLV95">isLV95</a></code>,
+      <code><a href="pychlv.chlvs.ChLV-class.html#unfalse2">unfalse2</a></code>
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- ==================== CLASS VARIABLES ==================== -->
+<a name="section-ClassVariables"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Class Variables</span></td>
+</tr>
+  <tr>
+    <td colspan="2" class="summary">
+    <p class="indent-wrapped-lines"><b>Inherited from <code><a href="pychlv.chlvs.ChLV-class.html">ChLV</a></code></b>:
+      <code><a href="pychlv.chlvs.ChLV-class.html#Bern">Bern</a></code>
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- ==================== PROPERTIES ==================== -->
+<a name="section-Properties"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Properties</span></td>
+</tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a href="pychlv.chlvs.ChLVr-class.html#ellipsoid" class="summary-name">ellipsoid</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="summary">
+    <p class="indent-wrapped-lines"><b>Inherited from <code><a href="pygeodesy.ltp.Ltp-class.html">pygeodesy.ltp.Ltp</a></code></b>:
+      <code><a href="pygeodesy.ltp.Ltp-class.html#ecef">ecef</a></code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code><a href="pygeodesy.ltp.LocalCartesian-class.html">pygeodesy.ltp.LocalCartesian</a></code></b>:
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#M">M</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#datum">datum</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#height0">height0</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#lat0">lat0</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#latlonheight0">latlonheight0</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#lon0">lon0</a></code>,
+      <code><a href="pygeodesy.ltp.LocalCartesian-class.html#lon00">lon00</a></code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code>pygeodesy.named._Named</code></b>:
+      <code>classname</code>,
+      <code>classnaming</code>,
+      <code>iteration</code>,
+      <code>name</code>,
+      <code>named</code>,
+      <code>named2</code>,
+      <code>named3</code>,
+      <code>named4</code>,
+      <code>sizeof</code>,
+      <code>typename</code>
+      </p>
+    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
+      <code>__class__</code>
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- ==================== METHOD DETAILS ==================== -->
+<a name="section-MethodDetails"></a>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Method Details</span></td>
+</tr>
+</table>
+<a name="__init__"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">__init__</span>&nbsp;(<span class="sig-arg">self</span>,
+        <span class="sig-arg">name</span>=<span class="sig-default"><code class="variable-quote">'</code><code class="variable-string">Bern</code><code class="variable-quote">'</code></span>)</span>
+    <br /><em class="fname">(Constructor)</em>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>New <a href="pychlv.chlvs.ChLVr-class.html" class="link">ChLVr</a> 
+  <i>Rigorous SwissTopo</i> converter, centered at <i>Bern, Ch</i>.</p>
+  <dl class="fields">
+    <dt>Arguments:</dt>
+    <dd><ul class="nomargin-top">
+        <li><strong class="pname"><code>name</code></strong> - Optional <code><b>name</b>=Bern.name</code> (<code>str</code>).</li>
+    </ul></dd>
+    <dt>Raises:</dt>
+    <dd><ul class="nomargin-top">
+        <li><code><strong class='fraise'>TypeError</strong></code> - Invalid <b><code>ecef</code></b>.</li>
+    </ul></dd>
+    <dt>Overrides:
+        object.__init__
+    </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="forward"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">forward</span>&nbsp;(<span class="sig-arg">self</span>,
+        <span class="sig-arg">latlonh</span>,
+        <span class="sig-arg">lon</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">height</span>=<span class="sig-default">0</span>,
+        <span class="sig-arg">M</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">**name</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Convert (Bessel1841) geodetic to <i>Swiss</i> (Mercator) projection 
+  coordinates.</p>
+  <dl class="fields">
+    <dt>Arguments:</dt>
+    <dd><ul class="nomargin-top">
+        <li><strong class="pname"><code>latlonh</code></strong> - Either a <code>LatLon</code>, <a 
+          href="pygeodesy.ltp.Ltp-class.html" class="link">Ltp</a> or 
+          <code>scalar</code> (geodetic) latitude (<code>degrees</code>).</li>
+        <li><strong class="pname"><code>lon</code></strong> - Optional, <code>scalar</code> (geodetic) longitude 
+          (<code>degrees</code>) iff <b><code>latlonh</code></b> is 
+          <code>scalar</code>, ignored otherwise.</li>
+        <li><strong class="pname"><code>height</code></strong> - Optional, height, vertically above (or below) the surface of the 
+          ellipsoid (<code>meter</code>) iff <b><code>latlonh</code></b> 
+          and <b><code>lon</code></b> are <code>scalar</code>, ignored 
+          otherwise.</li>
+        <li><strong class="pname"><code>M</code></strong> - Ignored, passed as-is (<code>None</code>).</li>
+        <li><strong class="pname"><code>name</code></strong> - Optional <code><b>name</b>=NN</code> (<code>str</code>).</li>
+    </ul></dd>
+    <dt>Returns:</dt>
+        <dd>A <a href="pychlv.chlvTuples.ChLV9Tuple-class.html" 
+          class="link">ChLV9Tuple</a><code>(Y, X, h_, lat, lon, height, 
+          ltp, ecef, M)</code> with the unfalsed <i>Swiss Y, X</i> 
+          coordinates, <i>Swiss h_</i> height, the given <i>geodetic</i> 
+          <code>lat</code>, <code>lon</code> and <code>height</code>, 
+          <code>ecef</code> (<a 
+          href="https://MrJean1.GitHub.io/PyGeodesy/docs/pygeodesy.ecef-module.html"
+          target="_top">Ecef9Tuple</a>) at <i>Bern, Ch</i> and 
+          <code>ltp</code> this <code>ChLVr</code> instance.</dd>
+    <dt>Raises:</dt>
+    <dd><ul class="nomargin-top">
+        <li><code><strong class='fraise'><a href="pychlv.__pygeodesy.ChLVError-class.html">ChLVError</a></strong></code> - Invalid or non-<code>scalar</code> <b><code>latlonh</code></b>, 
+        <b><code>lon</code></b> or <b><code>height</code></b>.</li>
+    </ul></dd>
+    <dt>Overrides:
+        pygeodesy.ltp.LocalCartesian.forward
+    </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="reverse"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">reverse</span>&nbsp;(<span class="sig-arg">self</span>,
+        <span class="sig-arg">enh_</span>,
+        <span class="sig-arg">n</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">h_</span>=<span class="sig-default">0</span>,
+        <span class="sig-arg">M</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">**name</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Convert <i>Swiss</i> (Mercator) projection to (Bessel1841) geodetic 
+  coordinates.</p>
+  <dl class="fields">
+    <dt>Arguments:</dt>
+    <dd><ul class="nomargin-top">
+        <li><strong class="pname"><code>enh_</code></strong> - A Swiss projection (<a 
+          href="pychlv.chlvTuples.ChLV9Tuple-class.html" 
+          class="link">ChLV9Tuple</a>) or the <code>scalar</code>, falsed 
+          <i>Swiss E_LV95</i> or <i>y_LV03</i> easting 
+          (<code>meter</code>).</li>
+        <li><strong class="pname"><code>n</code></strong> - Falsed <i>Swiss N_LV95</i> or <i>x_LV03</i> northing 
+          (<code>meter</code>) iff <b><code>enh_</code></b> is 
+          <code>scalar</code>, ignored otherwise.</li>
+        <li><strong class="pname"><code>h_</code></strong> - <i>Swiss h'</i> height (<code>meter</code>) iff 
+          <b><code>enh_</code></b> and <b><code>n</code></b> are 
+          <code>scalar</code>, ignored otherwise.</li>
+        <li><strong class="pname"><code>M</code></strong> - Ignored, passed as-is (<code>None</code>).</li>
+        <li><strong class="pname"><code>name</code></strong> - Optional <code><b>name</b>=NN</code> (<code>str</code>).</li>
+    </ul></dd>
+    <dt>Returns:</dt>
+        <dd>A <a href="pychlv.chlvTuples.ChLV9Tuple-class.html" 
+          class="link">ChLV9Tuple</a><code>(Y, X, h_, lat, lon, height, 
+          ltp, ecef, M)</code> with the unfalsed <i>Swiss Y, X</i> 
+          coordinates, <i>Swiss h_</i> height, the given <i>geodetic</i> 
+          <code>lat</code>, <code>lon</code> and <code>height</code>, 
+          <code>ecef</code> (<a 
+          href="https://MrJean1.GitHub.io/PyGeodesy/docs/pygeodesy.ecef-module.html"
+          target="_top">Ecef9Tuple</a>) at <i>Bern, Ch</i> and 
+          <code>ltp</code> this <code>ChLVr</code> instance.</dd>
+    <dt>Raises:</dt>
+    <dd><ul class="nomargin-top">
+        <li><code><strong class='fraise'><a href="pychlv.__pygeodesy.ChLVError-class.html">ChLVError</a></strong></code> - Invalid or non-<code>scalar</code> <b><code>enh_</code></b>, 
+        <b><code>n</code></b> or <b><code>h_</code></b>.</li>
+    </ul></dd>
+    <dt>Overrides:
+        pygeodesy.ltp.LocalCartesian.reverse
+    </dt>
+  </dl>
+</td></tr></table>
+</div>
+<br />
+<!-- ==================== PROPERTY DETAILS ==================== -->
+<a name="section-PropertyDetails"></a>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Property Details</span></td>
+</tr>
+</table>
+<a name="ellipsoid"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <h3 class="epydoc">ellipsoid</h3>
+  
+  <dl class="fields">
+    <dt>Get method:</dt>
+    <dd class="value"><span class="summary-sig">ellipsoid(<span class="summary-sig-arg">self</span>)</span>
+        - Get the ellipsoid (<code>Bessel1841</code>).
+    </dd>
+    <dt>Set method:</dt>
+    <dd class="value"><span class="summary-sig">_fset_error(<span class="summary-sig-arg">inst</span>,
+        <span class="summary-sig-arg">val</span>)</span>
+        - Throws an <code>AttributeError</code>, always.
+    </dd>
+    <dt>Delete Method:</dt>
+    <dd class="value"><span class="summary-sig">_fdel(<span class="summary-sig-arg">inst</span>)</span>
+        - Zap the <i>cached/memoized</i> <code>property</code> value.
+    </dd>
+  </dl>
+</td></tr></table>
+</div>
+<br />
+<!-- ==================== NAVIGATION BAR ==================== -->
+<table class="navbar" border="0" width="100%" cellpadding="0"
+       bgcolor="#a0c0ff" cellspacing="0">
+  <tr valign="middle">
+  <!-- Home link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="pychlv-module.html">Home</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Tree link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="module-tree.html">Trees</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Index link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="identifier-index.html">Indices</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Help link -->
+      <th>&nbsp;&nbsp;&nbsp;<a
+        href="help.html">Help</a>&nbsp;&nbsp;&nbsp;</th>
+
+  <!-- Project homepage -->
+      <th class="navbar" align="right" width="100%">
+        <table border="0" cellpadding="0" cellspacing="0">
+          <tr><th class="navbar" align="center"
+            ><a class="navbar" target="_top" href="https://GitHub.com/mrJean1/PyChLV">pychlv</a></th>
+          </tr></table></th>
+  </tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%%">
+  <tr>
+    <td align="left" class="footer">
+    Generated by Epydoc 3.0.1 on Fri Jul 17 14:31:17 2026
+    </td>
+    <td align="right" class="footer">
+      <a target="mainFrame" href="http://epydoc.sourceforge.net"
+        >http://epydoc.sourceforge.net</a>
+    </td>
+  </tr>
+</table>
+
+<script type="text/javascript">
+  <!--
+  // Private objects are initially displayed (because if
+  // javascript is turned off then we want them to be
+  // visible); but by default, we want to hide them.  So hide
+  // them unless we have a cookie that says to show them.
+  checkCookie();
+  // -->
+</script>
+</body>
+</html>
