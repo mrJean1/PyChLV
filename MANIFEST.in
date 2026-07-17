@@ -1,0 +1,8 @@
+graft docs
+include docs.html
+include requirements.txt
+graft test
+graft testcoverage
+include testcoverage.pdf
+include testcoverage.rc
+graft testresults
