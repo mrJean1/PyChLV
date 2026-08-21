@@ -4,7 +4,7 @@
 u'''Classes L{ChLV9Tuple}, L{ChLVEN2Tuple}, L{ChLVYX2Tuple} and L{ChLVyx2Tuple}.
 '''
 
-from pychlv.__pygeodesy import (_X_, _Y_, _all_OTHER, _NamedTuple)
+from pychlv.__pygeodesy import (_X_, _Y_, _ALL_OTHER, _NamedTuple)
 from pygeodesy import (Local9Tuple, Meter,
                        Property_RO, property_RO, property_ROver)
 __all__ = ()
@@ -144,27 +144,12 @@ class ChLV9Tuple(Local9Tuple):
         return self.h_
 
 
-class ChLVYX2Tuple(_NamedTuple):
-    '''2-Tuple C{(Y, X)} with B{unfalsed} I{Swiss LV95} easting and northing
-       in C{meter}.
-    '''
-    _Names_ = (_Y_,   _X_)
-    _Units_ = ( Meter, Meter)
-
-    def false2(self, LV95=True):
-        '''Return the falsed C{Swiss LV95} or C{LV03} version of the projection.
-
-           @see: Function L{ChLV.false2} for more information.
-        '''
-        return _chlvs.ChLV.false2(*self, LV95=LV95, name=self.name)
-
-
 class ChLVEN2Tuple(_NamedTuple):
     '''2-Tuple C{(E_LV95, N_LV95)} with B{falsed} I{Swiss LV95} easting and
        northing in C{meter (2_600_000, 1_200_000)} and origin at C{Bern, Ch}.
     '''
     _Names_ = ('E_LV95', 'N_LV95')
-    _Units_ = ChLVYX2Tuple._Units_
+    _Units_ = ( Meter,    Meter)
 
     def unfalse2(self):
         '''Return this projection as an B{unfalsed} L{ChLVYX2Tuple}.
@@ -174,12 +159,27 @@ class ChLVEN2Tuple(_NamedTuple):
         return _chlvs.ChLV.unfalse2(*self, LV95=True, name=self.name)
 
 
+class ChLVYX2Tuple(_NamedTuple):
+    '''2-Tuple C{(Y, X)} with B{unfalsed} I{Swiss LV95} easting and northing
+       in C{meter}.
+    '''
+    _Names_ = (_Y_,  _X_)
+    _Units_ = ChLVEN2Tuple._Units_
+
+    def false2(self, LV95=True):
+        '''Return the falsed C{Swiss LV95} or C{LV03} version of the projection.
+
+           @see: Function L{ChLV.false2} for more information.
+        '''
+        return _chlvs.ChLV.false2(*self, LV95=LV95, name=self.name)
+
+
 class ChLVyx2Tuple(_NamedTuple):
     '''2-Tuple C{(y_LV03, x_LV03)} with B{falsed} I{Swiss LV03} easting and
        northing in C{meter (600_000, 200_000)} and origin at C{Bern, Ch}.
     '''
     _Names_ = ('y_LV03', 'x_LV03')
-    _Units_ = ChLVYX2Tuple._Units_
+    _Units_ = ChLVEN2Tuple._Units_
 
     def unfalse2(self):
         '''Return this projection as an B{unfalsed} L{ChLVYX2Tuple}.
@@ -189,7 +189,7 @@ class ChLVyx2Tuple(_NamedTuple):
         return _chlvs.ChLV.unfalse2(*self, LV95=False, name=self.name)
 
 
-__all__ += _all_OTHER(ChLV9Tuple, ChLVEN2Tuple, ChLVYX2Tuple, ChLVyx2Tuple)
+__all__ += _ALL_OTHER(ChLV9Tuple, ChLVEN2Tuple, ChLVYX2Tuple, ChLVyx2Tuple)
 
 # **) MIT License
 #

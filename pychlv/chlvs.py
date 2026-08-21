@@ -18,7 +18,7 @@ from pychlv.__pygeodesy import (ChLVError, _args_kwds_names, _isin, _over,
                                _0_01, _0_5, _1_0, _2_0, _60_0, _100_0, _3600_0,
                                _WGS84, _llhn4, _xyzn4,
                                _NotImplementedError, _xkwds, _floor,
-                               _DOT_, _not_falsed_, _all_OTHER)
+                               _DOT_, _not_falsed_, _ALL_OTHER)
 from pychlv.chlvTuples import ChLVEN2Tuple, ChLV9Tuple, ChLVYX2Tuple, ChLVyx2Tuple
 from pygeodesy import (EcefKarney, EPS, Fdot_, fdot_, Fhorner, fsumf_, Lamd,
                        LatLon4Tuple, LocalCartesian, Ltp, map1, Phid, PI_2,
@@ -28,7 +28,7 @@ from pygeodesy import (EcefKarney, EPS, Fdot_, fdot_, Fhorner, fsumf_, Lamd,
 from math import asin, atan, atan2, degrees, exp, fabs, log, sin, sqrt
 
 __all__ = ()
-__version__ = '26.07.17'
+__version__ = '26.08.18'
 
 _height0_ = 'height0'
 _TRIPS    =  16  # 6..7 sufficient
@@ -548,7 +548,7 @@ def _log_tan(phi):
 
 del _ChLV()._enh_n_h  # PYCHOK set/check the _ChLV._enh_n_h names
 
-__all__ += _all_OTHER(ChLV, ChLVa, ChLVe, ChLVr,  # passed along from PyGeodesy
+__all__ += _ALL_OTHER(ChLV, ChLVa, ChLVe, ChLVr,  # passed along from PyGeodesy
                       EcefKarney, LatLon4Tuple, LocalCartesian, Ltp)
 
 # **) MIT License

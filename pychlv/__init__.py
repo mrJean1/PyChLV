@@ -16,40 +16,24 @@ _pychlv_       = __package__ or  os_path.basename(pychlv_abspath)
 # setting __path__ should ...
 __path__ = [pychlv_abspath]
 try:  # ... make this import work, ...
-    import pychlv.__pygeodesy as _  # noqa: F401
-except ImportError:  # ... if it doesn't, extend sys.path to include
-    # this very directory such that all public and private sub-modules
-    # can be imported (by epydoc, checked by PyChecker, etc.)
+    import pychlv.__pygeodesy as __pygeodesy  # noqa: F401
+except ImportError:  # ... if not, extend sys.path
     if pychlv_abspath not in sys.path:
-        sys.path.insert(0, pychlv_abspath)  # XXX __path__[0]
+        sys.path.insert(0, pychlv_abspath)
+    import pychlv.__pygeodesy as __pygeodesy  # noqa: F401
 
-try:  # PYCHOK pygeodesy
-    from pychlv.__pygeodesy import *  # noqa: F403
-except (AttributeError, ImportError) as x:
-    raise AssertionError(str(x))
+import pychlv.chlvs as _chlvs # noqa: F401
+import pychlv.chlvTuples as _chlvTuples  # noqa: F401
 
-from pychlv.chlvs import *  # noqa: F403
-from pychlv.chlvTuples import *  # noqa: F403
+__all__ = __pygeodesy._ALL_STAR(_pychlv_, _chlvs, _chlvTuples, __pygeodesy)
+__version__ = '26.08.18'
 
-
-def _all__init__(*names):  # deleted below
-    from pychlv.__pygeodesy import _all__all__  # PYCHOK ...
-    _all__all__.extend(names)
-    _all__all__[:] = sorted(_all__all__)  # set(_all__all__)
-    return _all__all__
+del _chlvs, _chlvTuples, os_path, sys
 
 
-def _versions():  # in .__main__, .v_self, .test/bases
+def _versions(**sep):  # in .__main__, ..test/bases
     # Get the pychlv, pygeodesy, Python ... versions (C{str}).
-    from pychlv.__pygeodesy import _SPACE_, _versions as _pygeodesy_versions  # PYCHOK ...
-    v  = __version__.replace('.0', '.')
-    l_ = [_pychlv_, v] + _pygeodesy_versions(None)
-    return _SPACE_.join(l_)  # PYCHOK shadows?
-
-
-__all__ = _all__init__('pychlv_abspath')
-__version__ = '26.07.17'
-# del _all__init__
+    return __pygeodesy._versions(pychlv=__version__, **sep)
 
 # **) MIT License
 #

@@ -3,7 +3,8 @@
 
 u'''(INTERNAL) C{pychlv} access to some private C{pygeodesy} attributes.
 '''
-_requires = '26.7.7'  # in README.rst, requirements.txt, setup.py
+_missing_ = 'missing'  # PYCHOK used!
+_requires = '26.8.18'  # in README.rst, requirements.txt, setup.py
 
 
 def _PyGeodesy_dir(requires):
@@ -14,7 +15,7 @@ def _PyGeodesy_dir(requires):
     except ImportError:
         import os.path as os_path
         import sys  # PYCHOK used!
-        _v = 'missing'
+        _v = _missing_
         # PYTHONPATH=.../PyChLV for development ONLY
         p = os_path.abspath(__file__)
         p = os_path.dirname(p)  # pychlv_abspath
@@ -37,7 +38,7 @@ def _PyGeodesy_dir(requires):
     def _t(v):
         return tuple(map(int, v.split('.')))  # _DOT_
 
-    if _v == 'missing' or _t(_v) < _t(requires):
+    if _v == _missing_ or _t(_v) < _t(requires):
         _v = ' %s, need %s or newer' % (_v, requires)
         raise ImportError('pygeodesy' + _v)
 
@@ -56,7 +57,7 @@ from pygeodesy.fsums import _floor  # noqa: F401
 from pygeodesy.internals import machine, _versions  # noqa: F401
 from pygeodesy.interns import (_DASH_, _DOT_, _ELLIPSIS_, _invalid_, # noqa: F401
                                _not_, _SPACE_, _X_, _Y_)  # noqa: F401
-from pygeodesy.lazily import _ALL_OTHER
+from pygeodesy.lazily import _ALL_OTHER, _ALL_STAR  # noqa: F401
 from pygeodesy.ltp import LocalError
 from pygeodesy.named import _NamedTuple  # noqa: F401
 
@@ -69,16 +70,8 @@ class ChLVError(LocalError):
     pass
 
 
-def _all_OTHER(*objs):  # PYCHOK shared
-    # collect all __all__ lists or tuples
-    _all = _ALL_OTHER(*objs)
-    _all__all__.extend(_all)
-    return _all
-
-_all__all__ = []  # PYCHOK in .__init__
-
-__all__ = _all_OTHER(latDMS, lonDMS, machine, ChLVError)
-__version__ = '26.07.16'
+__all__ = _ALL_OTHER(ChLVError, latDMS, lonDMS, machine)
+__version__ = '26.08.18'
 
 
 # **) MIT License

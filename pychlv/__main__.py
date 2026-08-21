@@ -106,13 +106,13 @@ while argv and argv[0].startswith(_DASH_):  # MCCABE 13
 
 
 # % python3.14 -m pychlv -v
-# pychlv 26.7.14 pygeodesy 26.7.27 Python 3.14.6 64bit arm64 macOS 26.5.2
+# pychlv 26.8.18 pygeodesy 26.8.18 Python 3.14.7 64bit arm64 macOS 26.5.2
 
 
 # % python3.14 -m pychlv --help
 # usage: python3 -m pychlv  [ -h | -help ]  [ -v | --version ]  [ -precision <ndigits> ]
-# 	[ -approximate | -ellipsoidal | -rigorous ] -forward  <lat> <lon> [ <height> ]
-# 	[ -approximate | -ellipsoidal | -rigorous ] -reverse  <Y> <X> [ <h> ]
+#     [ -approximate | -ellipsoidal | -rigorous ] -forward  <lat> <lon> [ <height> ]
+#     [ -approximate | -ellipsoidal | -rigorous ] -reverse  <Y> <X> [ <h> ]
 
 
 # % python3.14 -m pychlv -forward 46.015314107 7.74720273 1742.449

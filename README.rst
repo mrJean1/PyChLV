@@ -28,7 +28,7 @@ before or after installation.
 Dependencies
 ============
 
-Installation of Python package pygeodesy_ is required, version 26.7.7 or newer.  Type
+Installation of Python package pygeodesy_ is required, version 26.8.18 or newer.  Type
 ``python[3] -m pip install -r requirements.txt`` to install.
 
 Documentation
@@ -61,7 +61,7 @@ All Python source code has been statically checked_ with Ruff_ using Python 3.13
 PyChecker_, PyFlakes_, PyCodeStyle_ (formerly Pep8) and McCabe_ using Python 2.7.18, both in
 64-bit on macOS 26.5.2 Tahoe only.
 
-*Last updated: July 17, 2026.*
+*Last updated: Aug 18, 2026.*
 
 License
 =======
