@@ -26,7 +26,7 @@ import pychlv.chlvs as _chlvs # noqa: F401
 import pychlv.chlvTuples as _chlvTuples  # noqa: F401
 
 __all__ = __pygeodesy._ALL_STAR(_pychlv_, _chlvs, _chlvTuples, __pygeodesy)
-__version__ = '26.08.18'
+__version__ = '26.08.28'
 
 del _chlvs, _chlvTuples, os_path, sys
 
